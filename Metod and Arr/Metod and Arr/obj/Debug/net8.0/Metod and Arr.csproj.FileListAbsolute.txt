@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\bin\Debug\net8.0\Metod and Arr.exe
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\bin\Debug\net8.0\Metod and Arr.deps.json
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\bin\Debug\net8.0\Metod and Arr.runtimeconfig.json
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\bin\Debug\net8.0\Metod and Arr.dll
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\bin\Debug\net8.0\Metod and Arr.pdb
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\Metod and Arr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\Metod and Arr.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\Metod and Arr.AssemblyInfo.cs
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\Metod and Arr.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\Metod and Arr.sourcelink.json
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\Metod and Arr.dll
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\refint\Metod and Arr.dll
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\Metod and Arr.pdb
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\Metod and Arr.genruntimeconfig.cache
+C:\Users\user\Desktop\Code1\Methods\Arr and metod\Metod and Arr\Metod and Arr\obj\Debug\net8.0\ref\Metod and Arr.dll
